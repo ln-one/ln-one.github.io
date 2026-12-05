@@ -13,7 +13,8 @@ Verified 2026-10-13.
 - Portrait: reused from the previous personal website, public/images/chunran-cafe-portrait.jpg.
 - Google Scholar and ORCID profile contents could not be retrieved; no metrics or education details were inferred from them.
 - Education dates and degree subsequently supplied by the owner: 2023-09-01 to 2027-07-01, Bachelor’s Degree, School of Computing and Artificial Intelligence, Southwest Jiaotong University, Chengdu, Sichuan, China. July 2027 is displayed as expected completion. Precise major and awards remain unspecified.
-- All four papers are labeled as preprints; no conference/journal acceptance claimed.
+- WSDM 2027 Findings issued an acceptance decision for EAHR on 2026-11-03, as shown in the owner-provided decision email. Later correspondence shows a withdrawal request and instructions for resubmitting it. Final withdrawal and proceedings publication are unverified, so the publication itself remains listed as a preprint.
+- WWW 2027 reviewer service is supported by an owner-provided review receipt. Assignment details remain private.
 
 - Current research direction updated directly by the owner on 2026-10-13: embodied artificial intelligence is the primary focus. VLA models, robot manipulation, simulation tasks, and model-inference efficiency are relevant entry points, but they do not define the full future research scope. Information-retrieval and RAG papers remain prior work with unchanged lineages and publication states; they are not the current primary direction.
 

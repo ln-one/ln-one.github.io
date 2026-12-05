@@ -24,3 +24,12 @@ permalink: /about/
 <p>{{ site.data.profile.education.school }}</p>
 <p class="education-location">{{ site.data.profile.education.location }}</p>
 </div>
+
+## Academic service
+
+<ul class="academic-service-list" markdown="0">
+  <li>
+    <a class="service-venue" href="https://www2027.thewebconf.org/">WWW 2027</a>
+    <span>Served as a peer reviewer for research submissions to the 2027 ACM Web Conference.</span>
+  </li>
+</ul>
