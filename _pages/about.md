@@ -17,7 +17,7 @@ permalink: /about/
 
 <div class="education-entry" markdown="0">
 <div class="education-heading">
-<h3>{{ site.institution }}</h3>
+<h3><a href="{{ site.institution_url }}">{{ site.institution }}</a></h3>
 <p class="education-date">{{ site.data.profile.education.start }} – {{ site.data.profile.education.end }} <span>(expected)</span></p>
 </div>
 <p class="education-degree">{{ site.data.profile.education.degree }}</p>
