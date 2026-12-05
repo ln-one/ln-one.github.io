@@ -6,7 +6,7 @@ education:
   expected: July 2027
   location: Chengdu, China
 research_interests:
+- name: Embodied AI
+  url: https://en.wikipedia.org/wiki/Embodied_cognition
 - name: Artificial Intelligence
   url: https://en.wikipedia.org/wiki/Artificial_intelligence
-- name: Information Retrieval
-  url: https://en.wikipedia.org/wiki/Information_retrieval
