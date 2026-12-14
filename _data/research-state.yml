@@ -126,10 +126,6 @@ works:
     visibility: public
     publication_state: preprint
     manifestations:
-      github:
-        repository_id: 1332463503
-        repository: "ln-one/dense-expands-sparse-anchors"
-        url: "https://github.com/ln-one/dense-expands-sparse-anchors"
       arxiv:
         id: "2608.15851"
         latest_verified_version: 2
@@ -145,7 +141,7 @@ works:
       confidence: high
       public_evidence:
         - public_arxiv_authorship
-        - owned_public_repository_linked_to_work
+        - public_orcid_profile
 
   - work_id: "ghrepo:1362348793"
     canonical_title: "Top-K Is Not a Budget for Hybrid Retrieval"
