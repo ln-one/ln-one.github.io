@@ -210,3 +210,29 @@ works:
         - public_arxiv_affiliation
         - public_orcid_profile
         - owned_public_repository_linked_to_work
+
+public_artifact_candidates:
+  - candidate_id: "ghrepo:1494657772"
+    canonical_title: "Equal Unions with Prescribed Group Sizes"
+    authors:
+      - name: "Chunran Zhang"
+        orcid: "0009-0005-8865-2090"
+        affiliation: "Southwest Jiaotong University"
+        self: true
+        position: 1
+    visibility: public
+    lifecycle_status: awaiting_public_preprint
+    homepage_sync: deferred
+    manifestations:
+      github:
+        repository_id: 1494657772
+        repository: "ln-one/equal-unions"
+        url: "https://github.com/ln-one/equal-unions"
+        artifact_type: lean_formalization
+    identity_resolution:
+      status: accepted
+      confidence: high
+      public_evidence:
+        - owned_public_repository
+        - exact_orcid_in_repository_readme
+        - exact_affiliation_in_repository_readme
