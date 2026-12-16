@@ -211,8 +211,7 @@ works:
         - public_orcid_profile
         - owned_public_repository_linked_to_work
 
-public_artifact_candidates:
-  - candidate_id: "ghrepo:1494657772"
+- work_id: "ghrepo:1494657772"
     canonical_title: "Equal Unions with Prescribed Group Sizes"
     authors:
       - name: "Chunran Zhang"
@@ -221,18 +220,27 @@ public_artifact_candidates:
         self: true
         position: 1
     visibility: public
-    lifecycle_status: awaiting_public_preprint
-    homepage_sync: deferred
+    publication_state: preprint
     manifestations:
       github:
         repository_id: 1494657772
         repository: "ln-one/equal-unions"
         url: "https://github.com/ln-one/equal-unions"
         artifact_type: lean_formalization
+      arxiv:
+        id: "2612.20513"
+        latest_verified_version: 1
+        latest_verified_revision_date: "2026-12-13"
+        primary_class: "math.CO"
+        secondary_classes:
+          - "cs.DM"
+          - "cs.IT"
+        url: "https://arxiv.org/abs/2612.20513"
     identity_resolution:
       status: accepted
       confidence: high
       public_evidence:
-        - owned_public_repository
+        - public_arxiv_authorship
+        - owned_public_repository_linked_to_work
         - exact_orcid_in_repository_readme
         - exact_affiliation_in_repository_readme
