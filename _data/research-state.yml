@@ -211,7 +211,7 @@ works:
         - public_orcid_profile
         - owned_public_repository_linked_to_work
 
-- work_id: "ghrepo:1494657772"
+  - work_id: "ghrepo:1494657772"
     canonical_title: "Equal Unions with Prescribed Group Sizes"
     authors:
       - name: "Chunran Zhang"
