@@ -1,3 +1,6 @@
+- date: "13 December 2026"
+  short_headline: '<a href="https://arxiv.org/abs/2612.20513">Equal Unions with Prescribed Group Sizes</a> preprint released.'
+  headline: 'New preprint: <a href="https://arxiv.org/abs/2612.20513">Equal Unions with Prescribed Group Sizes</a>, with a public <a href="https://github.com/ln-one/equal-unions">Lean formalization</a>.'
 - date: "3 November 2026"
   short_headline: '<a href="https://arxiv.org/abs/2608.07152">EAHR</a> received a WSDM 2027 Findings acceptance decision.'
   headline: '<a href="https://arxiv.org/abs/2608.07152">Exact Adaptive Hybrid Retrieval Without Fixed Top-L Cutoffs</a> received an acceptance decision from WSDM 2027 Findings. The preprint is available on arXiv.'
