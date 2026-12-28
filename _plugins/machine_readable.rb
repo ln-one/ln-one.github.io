@@ -101,7 +101,7 @@ Jekyll::Hooks.register :site, :post_render do |site|
     resources << "- [Code](#{entry[:code]})" unless entry[:code].to_s.empty?
     text << resources.join("\n")
   end
-  text << "## News\n\n[Full news archive](#{link.call('/allnews.html')})"
+  text << "## News\n\n[Full news archive](#{link.call('/allnews/')})"
   MachineReadable.write(site, 'profile.md', text.join("\n\n") + "\n")
   MachineReadable.write(site, 'llms.txt', <<~TEXT)
     # #{site.config['name']}
@@ -113,7 +113,7 @@ Jekyll::Hooks.register :site, :post_render do |site|
     - [About](#{link.call('/about/')}): Human-readable biography and education.
     - [Publications](#{link.call('/publications/')}): Complete research list with BibTeX and source links; the homepage is only a selection.
     - [CV](#{link.call(site.config['links']['cv'])}): Academic CV in PDF.
-    - [News archive](#{link.call('/allnews.html')}): Dated updates.
+    - [News archive](#{link.call('/allnews/')}): Dated updates.
 
     Work status is listed explicitly. Preprints are not presented as accepted journal or conference publications. Linked manuscripts are the primary sources for methods and results; website summaries are brief descriptions.
   TEXT

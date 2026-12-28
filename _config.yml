@@ -82,6 +82,13 @@ permalink: /blog/:year/:title/
 
 include:
   - _pages
+  - _redirects
+
+defaults:
+  - scope:
+      path: "google522b2d447bcc159b.html"
+    values:
+      sitemap: false
 
 sass:
   style: compressed
