@@ -1,7 +1,7 @@
 ---
 title: "News"
 layout: page
-permalink: /allnews.html
+permalink: /allnews/
 ---
 
 # News

@@ -1,5 +1,6 @@
 """Check built internal links, assets, publication records and demo removal."""
 import json
+import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
@@ -38,6 +39,12 @@ for key, identifier in works.items():
 assert not (root / 'practice').exists(), 'Unpublished Practice output must not be generated'
 for public_file in (root / 'index.html', root / 'assets/search.json', root / 'sitemap.xml'):
     assert '/practice' not in public_file.read_text(), f'Practice still exposed in {public_file}'
+sitemap = ET.parse(root / 'sitemap.xml')
+paths = {urlsplit(loc.text).path for loc in sitemap.iterfind('.//{*}loc')}
+assert '/allnews/' in paths and '/allnews.html' not in paths, 'Check news archive URL'
+for verification in Path('.').glob('google*.html'):
+    assert (root / verification).read_bytes() == verification.read_bytes()
+    assert '/' + verification.name not in paths, 'Verification files must stay out of the sitemap'
 for private in ('AGENTS.md', 'MIGRATION.md', 'CONTENT_SOURCES.md', 'docs', 'assets/citesty.csl', 'package.json', 'scripts', '_practice', 'output'):
     if (root/private).exists(): errors.append(f'Build exposes {private}')
 assert (root / 'papers/Chunran_Zhang_CV.pdf').read_bytes().startswith(b'%PDF-'), 'CV download must be a PDF'
