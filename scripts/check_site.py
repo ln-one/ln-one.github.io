@@ -20,11 +20,18 @@ for file in root.rglob('*.html'):
     text = file.read_text(); parser.feed(text)
     for demo in ('Richard Feynman', 'Nobel Prize', 'California Institute of Technology'):
         if demo in text: errors.append(f'{file}: demo content {demo}')
-for key, identifier in (('dibud', '2609.15143'), ('opacity', '2609.14971'), ('desa', '2608.15851'), ('eahr', '2608.07152')):
-    home = (root / 'index.html').read_text()
-    publications = (root / 'publications/index.html').read_text()
+home = (root / 'index.html').read_text()
+publications = (root / 'publications/index.html').read_text()
+works = {
+    'equalunions': '2612.20513',
+    'opacity': '2609.14971',
+    'dibud': '2609.15143',
+    'desa': '2608.15851',
+    'eahr': '2608.07152',
+}
+for key, identifier in works.items():
     anchor = f'pub-zhang2026{key}'
-    if f'/publications/#{anchor}' not in home:
+    if key in ('equalunions', 'opacity', 'dibud', 'desa') and f'/publications/#{anchor}' not in home:
         errors.append(f'Homepage: missing work link {anchor}')
     if f'id="{anchor}"' not in publications or f'https://arxiv.org/abs/{identifier}' not in publications:
         errors.append(f'Publications: missing {identifier} or its anchor')
@@ -37,7 +44,7 @@ assert (root / 'papers/Chunran_Zhang_CV.pdf').read_bytes().startswith(b'%PDF-'),
 # Search results must lead to real pages and publication anchors.
 search_records = json.loads((root / 'assets/search.json').read_text())
 publication_records = [item for item in search_records if item.get('kind') == 'publication']
-if len(publication_records) < 4:
+if len(publication_records) < len(works):
     errors.append('Search index is missing publication records')
 class Anchors(HTMLParser):
     def __init__(self):
@@ -56,4 +63,4 @@ for item in search_records:
         if unquote(url.fragment) not in parser.ids:
             errors.append(f"Search index: missing anchor {item['url']}")
 if errors: raise SystemExit('\n'.join(errors))
-print('Passed: internal links/assets, all four preprints, demo removal, source-file exclusions, and search destinations.')
+print('Passed: internal links/assets, publication records, demo removal, source-file exclusions, and search destinations.')

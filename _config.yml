@@ -32,7 +32,7 @@ description: "Chunran Zhang — undergraduate at Southwest Jiaotong University f
 # When deploying with the included GitHub Actions workflow these are filled
 # in automatically from your Pages settings (user site, project site, or
 # custom domain). Set them only if you host the site somewhere else.
-url: "https://ln-one.github.io"
+url: "https://ln-one.crabnon.org"
 baseurl: ""
 
 # Analytics -- fill in whichever service you use; leave the rest blank.

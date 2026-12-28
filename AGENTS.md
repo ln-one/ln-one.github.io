@@ -139,7 +139,7 @@ copying content into each page.
 ## Verification
 
 After changes, run `npm run build` followed by `npm run check`.
-The checker validates built internal links/assets, all four current preprints,
+The checker validates built internal links/assets, publication records,
 demo-content removal, and source-file exclusions. It does not replace browser
 checks, validate external destinations, or run Astro, ESLint, or Prettier.
 
@@ -155,9 +155,9 @@ that could not be completed. Do not claim visual verification from a build alone
 
 ## Deployment
 
-`.github/workflows/deploy.yml` builds and deploys pushes to `main` through GitHub
-Actions, with production `url` and `baseurl` supplied by GitHub Pages settings.
-The configured production URL is `https://ln-one.github.io/`.
+Pushes to `main` publish the checked build to Cloudflare Pages at
+`https://ln-one.crabnon.org/`. The same workflow then replaces HTML pages
+with redirects for `ln-one.github.io`, preserving downloads and verification files.
 PR CI separately builds and runs HTMLProofer for internal links.
 Both workflows rasterize favicon assets during their builds.
 
