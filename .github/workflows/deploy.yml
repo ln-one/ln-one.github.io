@@ -64,7 +64,9 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
 
       - name: Prepare legacy links
-        run: python3 scripts/redirects.py
+        run: |
+          curl -fsS --retry 3 https://ln-one.crabnon.org/ | grep -F 'https://ln-one.crabnon.org/' > /dev/null
+          python3 scripts/redirects.py
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5

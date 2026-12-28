@@ -4,6 +4,7 @@ _site/
 .DS_Store
 /vendor/
 .bundle/
+.wrangler/
 .worktrees/
 _config_pages.yml
 

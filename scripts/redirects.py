@@ -10,7 +10,9 @@ origin = 'https://ln-one.crabnon.org'
 for page in root.rglob('*.html'):
     if page.read_bytes().startswith(b'google-site-verification:'):
         continue
-    path = page.relative_to(root).as_posix().removesuffix('index.html')
+    path = page.relative_to(root).as_posix()
+    if page.name == 'index.html':
+        path = path.removesuffix('index.html')
     target = escape(origin + '/' + quote(path))
     page.write_text(f'''<!doctype html>
 <meta charset="utf-8">
@@ -20,5 +22,4 @@ for page in root.rglob('*.html'):
 <script>location.replace("{origin}"+location.pathname+location.search+location.hash)</script>
 <link rel="canonical" href="{target}">
 <noscript><meta http-equiv="refresh" content="0;url={target}"></noscript>
-<a href="{target}">Chunran Zhang</a>
 ''', encoding='utf-8')
