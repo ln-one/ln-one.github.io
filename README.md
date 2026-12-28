@@ -1,6 +1,6 @@
 # Chunran Zhang
 
-Personal academic website · [ln-one.github.io](https://ln-one.github.io/)
+Personal academic website · [ln-one.crabnon.org](https://ln-one.crabnon.org/)
 
 Built with Jekyll and Jekyll Scholar. Requires Ruby 3.4+ and Bundler.
 
