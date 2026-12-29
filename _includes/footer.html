@@ -3,7 +3,8 @@
     <div class="footer-links">
       <section aria-labelledby="footer-contact-heading">
         <h2 id="footer-contact-heading">Contact</h2>
-        {% if site.email %}<a href="mailto:{{ site.email }}">{% include icon.html name="envelope" %} {{ site.email }}</a>{% endif %}
+        {% if site.contact_email %}<a href="mailto:{{ site.contact_email }}">{% include icon.html name="envelope" %} {{ site.contact_email }}</a>{% endif %}
+        {% if site.email %}<a href="mailto:{{ site.email }}">{% include icon.html name="university" %} {{ site.email }}</a>{% endif %}
         {% if site.links.github and site.links.github != "" %}<a href="{{ site.links.github }}">{% include icon.html name="github" %} GitHub</a>{% endif %}
       </section>
       <nav aria-labelledby="footer-profiles-heading">
